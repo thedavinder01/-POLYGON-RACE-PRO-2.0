@@ -105,7 +105,6 @@ Alternatively, open the folder in Visual Studio Code and launch `index.html` usi
 polygon-race-pro/
 ├── index.html
 ├── README.md
-└── images/
     ├── dashboard.png
     ├── race-visualization.png
     └── geometry-analytics.png
@@ -113,7 +112,7 @@ polygon-race-pro/
 
 ## Deployment
 
-The project is a static web application and can be deployed using GitHub Pages or Vercel. Keep `index.html` at the root of the published directory and preserve the `images/` folder for the README screenshots.
+The project is a static web application and can be deployed using GitHub Pages or Vercel. Keep `index.html` at the root of the published directory and preserve the  folder for the README screenshots.
 
 ## Applications
 
