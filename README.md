@@ -16,7 +16,7 @@ The project combines geometric mathematics, real-time visualization, neon animat
 
 ## Project Preview
 
-![Polygon Race Pro 2.0 dashboard](images/dashboard.png)
+![Polygon Race Pro 2.0 dashboard](dashboard.png)
 
 ## Key Features
 
@@ -34,7 +34,7 @@ The project combines geometric mathematics, real-time visualization, neon animat
 
 ## Race Visualization
 
-![Synchronized polygon race and timeline controls](images/race-visualization.png)
+![Synchronized polygon race and timeline controls](race-visualization.png)
 
 ## Mathematical Model
 
@@ -70,7 +70,7 @@ The 16-gon is approximately 5.03 shared-edge lengths tall. Although the polygons
 
 ## Real-Time Geometry Analytics
 
-![Live mathematical data and geometry formulas](images/geometry-analytics.png)
+![Live mathematical data and geometry formulas](geometry-analytics.png)
 
 ## Technology Stack
 
